@@ -1,0 +1,5 @@
+{
+  "spec": "note shared buffers 128",
+  "anchor": "shared buffers",
+  "draft": "Set shared buffers to 128."
+}
